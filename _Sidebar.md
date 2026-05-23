@@ -284,17 +284,6 @@
 
 <details close>
 <summary>Wisの追加設定</summary>
-<ul>
-インポスター<br>
-<li>==なし==</li><br>
-</ul>
-クルーメイト<br>
-・ [[シーアの追加設定]]<br>
-・ [[パン屋の追加設定]]
-<ul>
-ニュートラル<br>
-<li>==なし==</li><br>
-</ul>
 
 </details>
 
