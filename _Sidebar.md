@@ -283,7 +283,7 @@
 </details>
 
 <details close>
-<summary>TOH-Pkoの追加設定</summary>
+<summary>Wisの追加設定</summary>
 <ul>
 インポスター<br>
 <li>==なし==</li><br>
