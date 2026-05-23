@@ -13,13 +13,7 @@
 <details close>
 <summary>インポスター陣営</summary>
 <h4>Wisの役職</h4>
-・ [[イビルゲッサー]]<br>
-・ [[自爆魔]]<br>
-・ [[ダブルキラー]]<br>
-・ [[チェイサー]]<br>
-・ [[波動砲]]<br>
-・ [[タイムリーパー]]<br>
-・ [[ロケット]]<br>
+
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します<br>
 <ul>
@@ -80,8 +74,8 @@
 </details>
 <details close>
 <summary>マッドメイト系役職</summary>
-<h4>TOH-Pkoの役職</h4>
-・ [[マッドメイト系役職について]]<br>
+<h4>Wisの役職</h4>
+
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
@@ -104,15 +98,8 @@
 </details>
 <details close>
 <summary>クルーメイト陣営</summary>
-<h4>TOH-Pkoの役職</h4>
-・ [[村長]]<br>
-・ [[霊媒師]]<br>
-・ [[パン屋]]<br>
-・ [[ラビット]]<br>
-・ [[サンタ]]<br>
-・ [[プクプク]]<br>
-・ [[ニムロッド]]<br>
-・ [[ナイスゲッサー]]<br>
+<h4>Wisの役職</h4>
+
 <h4>AmongUsバニラ・TOH・TOHKの役職</h4>
 
 ※TOH-KのWikiページへ移動します
@@ -171,21 +158,7 @@
 <details close>
 <summary>ニュートラル陣営</summary>
 <h4>Wisの役職</h4>
-・ [[波動砲ジャッカル]]<br>
-・ [[キューピッド]]<br>
-・ [[イーター]]<br>
-・ [[陰陽師]]<br>
-・ [[神]]<br>
-・ [[チャッター]]<br>
-・ [[マグロ]]<br>
-・ [[スペランカー]]<br>
-・ [[フリーター]]<br>
-・ [[モイラ]]<br>
-・ [[パブロフのオーナー]]<br>
-・ [[爆ぜ師]]<br>
-・ [[自殺願望者]]<br>
-・ [[バットガール]]<br>
-・ [[スタンドマスター]]<br>
+
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
@@ -225,7 +198,7 @@
 
 <details close>
 <summary>コンビネーション役職</summary>
-<h4>TOH-Pkoの役職</h4>
+<h4>Wisの役職</h4>
 
 <h4>TOH・TOHKの属性</h4>
 ※TOH-KのWikiページへ移動します
@@ -242,8 +215,7 @@
 <details close>
 <summary>属性</summary>
 <h4>Wisの役職</h4>
-・ [[スタミナー]]<br>
-・ [[ジャンボ]]<br>
+
 <h4>TOH・TOHKの属性</h4>
 ※TOH-KのWikiページへ移動します
 
